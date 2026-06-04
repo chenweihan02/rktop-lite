@@ -1,0 +1,6 @@
+rktop-log-*.csv
+*.csv
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
